@@ -1,6 +1,5 @@
-Organization Hub is a WordPress plugin that provides functionality for managing sites in an network-enabled instance of WordPress including:
-* batch creation and updating of posts, pages, taxonomies, links, users and sites
-* synchronization of an organization’s users with WordPress users
-* aggregation of additional site meta-data including number of posts, pages and comments and views for sorting and filtering by this meta-data
+The Organization Hub is a collection of useful tools for maintaining a multisite WordPress instance for an organization.
 
-Organization Hub can be used in conjunction with Connections Hub to automatically create profiles sites for all the users in a given organization.  
+The Organization Hub (Network) is designed to be used by network administrators in order to keep track of current users, site stats, and to make batch changes to the WordPress sites.  The [Users](https://github.com/clas-web/organization-hub/wiki/Users) page keeps track of the organization users, their profile site, and any connections posts (see [Connections Hub](https://github.com/clas-web/connections-hub)).  The [Sites](https://github.com/clas-web/organization-hub/wiki/Sites) page is a listing of all the current sites, its posts and pages count, and the last time it was updated and by whom.  The [Upload](https://github.com/clas-web/organization-hub/wiki/Batch-Upload) page is used to batch import large amounts of posts, pages, links, taxonomies, users, and sites. 
+
+The Organization Hub (Site) is designed for individual sites and only includes the [batch upload](https://github.com/clas-web/organization-hub/wiki/Batch-Upload) capabilities.

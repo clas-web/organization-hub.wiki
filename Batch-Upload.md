@@ -1,6 +1,6 @@
 The Batch Upload page allows an administrator either on the network admin or site admin to perform a large amount of actions through the use of a CSV file.  The items are uploaded via a CSV file on the [Upload](#upload-batch-items) tab, then items can be viewed or processed in the [List](#list-and-process-batch-items) tab.
 
-#### Upload Batch Items
+# Upload Batch Items
 
 Batch Upload allows for the addition, modification, or removal of vast amounts of data through the use of a CSV file.  Below are the supported types, which each support a number of actions.  Each actions has different required fields / columns that must be present in the CSV file in order to process the item.  Using Batch Upload via the network admin interface requires the site name / slug, but the site admin interface does not require the site column.  Examples of batch upload CSV files can be found in the [examples/upload](https://github.com/clas-web/organization-hub/tree/master/examples/upload) folder.
 
@@ -14,7 +14,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[user](#type-user):*** Add, modify, and delete WordPress users.
 - ***[option](#type-option):*** Add, modify, and delete site options.
 
-#### Type: post
+## Type: post
 
 **Supported Actions:**
 
@@ -35,7 +35,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[delete-meta](#type-post-action-delete-meta):*** Deletes a custom field / metadata for the post.
 - ***[copy-meta](#type-post-action-copy-meta):*** Creates a copy of the custom field / metadata with a new name.  If the field does not exists, a copy will not be made.  If the new field already exists, it will be overwritten.
 
-**Type: post, Action: add**
+### Type: post, Action: add
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, guid, status, password, categories, tags, taxonomy-{name}, meta-{name}
@@ -260,7 +260,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***new-name:*** The new name of the custom field.
 
-#### Type: page
+## Type: page
 
 **Supported Actions:**
 
@@ -452,7 +452,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***new-name:*** The new name of the custom field.
 
-#### Type: link
+## Type: link
 
 **Supported Actions:**
 
@@ -539,7 +539,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-#### Type: taxonomy
+## Type: taxonomy
 
 **Supported Actions:**
 
@@ -581,7 +581,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***terms:*** The name of terms that need to be renamed.
 - ***new-terms:*** The new names of the terms from the terms.  If multiple terms are specified in the terms field, then the same amount of terms should be specified in this field.
 
-#### Type: site
+## Type: site
 
 **Supported Actions:**
 
@@ -652,7 +652,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-#### Type: user
+## Type: user
 
 **Supported Actions:**
 
@@ -778,7 +778,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the user meta data.
 - ***new-name:*** The new name of the user meta data.
 
-#### Type: option
+## Type: option
 
 **Supported Actions:**
 
@@ -855,7 +855,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-#### List and Process Batch Items
+## List and Process Batch Items
 
 The batch items can be viewed and processed on the List page.  The batch items table lists all of the data imported through the CSV file and an additional **Timestamp** column.  The timestamp controls the order the items will be processed.
 

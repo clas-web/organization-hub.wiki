@@ -39,7 +39,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, guid, status, password, categories, tags, taxonomy-{name}, meta-{name}
-- *******
+------ 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:***  The excerpt of the post.

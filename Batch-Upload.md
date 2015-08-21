@@ -474,7 +474,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the link.
 - ***url:*** The url for the link.
 - ***description:*** The description of the link.
-- ***target:*** The target for the link, such as "_blank".
+- ***target:*** The target for the link, such as "\_blank".
 - ***categories:*** The category or categories for the link separated by a comma.
 
 ##### Type: link, Action: update
@@ -488,7 +488,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the link.
 - ***url:*** The url for the link.
 - ***description:*** The description of the link.
-- ***target:*** The target for the link, such as "_blank" or "_top".
+- ***target:*** The target for the link, such as "\_blank" or "\_top".
 - ***categories:*** The category or categories for the link separated by a comma.
 
 ##### Type: link, Action: replace
@@ -502,7 +502,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the link.
 - ***url:*** The url for the link.
 - ***description:*** The description of the link.
-- ***target:*** The target for the link, such as "_blank" or "_top".
+- ***target:*** The target for the link, such as "\_blank" or "\_top".
 - ***categories:*** The category or categories for the link separated by a comma.
 
 ##### Type: link, Action: delete

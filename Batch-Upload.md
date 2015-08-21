@@ -58,7 +58,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***taxonomy-{name}:*** Any custom taxonomy terms to associate with the post.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  If the taxonomy term does not exist, then the term will be created.  If the taxonomy is hierarchical and the term should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a term have not been created, then they will be created.  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 - ***meta-{name}:*** A custom field / meta data for the post.  For example, to add a meta field for "profile-site-url" as a custom field for a post: "meta-profile-site-url".
 
-**Type: post, Action: update**
+#### Type: post, Action: update
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, status, password, categories, tags, taxonomy-{name}, meta-{name}
@@ -80,7 +80,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***taxonomy-{name}:*** Any custom taxonomy terms to associate with the post.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  If the taxonomy term does not exist, then the term will be created.  If the taxonomy is hierarchical and the term should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a term have not been created, then they will be created.  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 - ***meta-{name}:*** A custom field / meta data for the post.  For example, to add a meta field for "profile-site-url" as a custom field for a post: "meta-profile-site-url".
 
-**Type: post, Action: replace**
+#### Type: post, Action: replace
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, guid, status, password, categories, tags, taxonomy-{name}, meta-{name}
@@ -103,7 +103,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***taxonomy-{name}:*** Any custom taxonomy terms to associate with the post.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  If the taxonomy term does not exist, then the term will be created.  If the taxonomy is hierarchical and the term should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a term have not been created, then they will be created.  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 - ***meta-{name}:*** A custom field / meta data for the post.  For example, to add a meta field for "profile-site-url" as a custom field for a post: "meta-profile-site-url".
 
-**Type: post, Action: prepend**
+#### Type: post, Action: prepend
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content
@@ -115,7 +115,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***excerpt:*** Content to prepend to the post's excerpt.
 - ***content:*** Content to append to the post's content.
 
-**Type: post, Action: append**
+#### Type: post, Action: append
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content
@@ -127,7 +127,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***excerpt:*** Content to prepend to the post's excerpt.
 - ***content:*** Content to append to the post's content.
 
-**Type: post, Action: delete**
+#### Type: post, Action: delete
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title
@@ -137,7 +137,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 
-**Type: post, Action: rename**
+#### Type: post, Action: rename
 
 - ***required fields:*** type, action, site, title, new-title
 - ***all supported fields:*** type, action, site, title, new-title
@@ -148,7 +148,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the post.
 - ***new-title:*** The new title for the post.
 
-**Type: post, Action: grep**
+#### Type: post, Action: grep
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, title, post-type, subject, regex, replace-text
@@ -162,7 +162,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-**Type: post, Action: add-taxonomy**
+#### Type: post, Action: add-taxonomy
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
@@ -175,7 +175,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***tags:*** The tag/tags to add to the post's existing tags.  If the tag does not exist, the the tag will be created.  Multiple tags should be separated by a comma with tags containing commas enclosed in quotes (").
 - ***taxonomy-{name}:*** Any custom taxonomy terms to add to the post's existing taxonomy terms.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  If the taxonomy term does not exist, then the term will be created.  If the taxonomy is hierarchical and the term should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a term have not been created, then they will be created.  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 
-**Type: post, Action: update-taxonomy**
+#### Type: post, Action: update-taxonomy
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
@@ -188,7 +188,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***tags:*** The tag/tags of the post.  If the tag does not exist, the the tag will be created.  Multiple tags should be separated by a comma with tags containing commas enclosed in quotes (").
 - ***taxonomy-{name}:*** Any custom taxonomy terms to associate with the post.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  If the taxonomy term does not exist, then the term will be created.  If the taxonomy is hierarchical and the term should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a term have not been created, then they will be created.  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 
-**Type: post, Action: delete-taxonomy**
+#### Type: post, Action: delete-taxonomy
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
@@ -201,7 +201,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***tags:*** The tag(s) to remove from the post.  Multiple tags should be separated by a comma with tags containing commas enclosed in quotes (").
 - ***taxonomy-{name}:*** Any custom taxonomy terms to remove from the post.  For example, to add a taxonomy term for "connection-group" used for the connections custom post Type: "taxonomy-connection-group".  Multiple terms for the taxonomy should be separated by a comma with terms containing commas enclosed in quotes (").
 
-**Type: post, Action: add-meta**
+#### Type: post, Action: add-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -213,7 +213,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The value of the metadata.
 
-**Type: post, Action: update-meta**
+#### Type: post, Action: update-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -225,7 +225,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The new value of the metadata.
 
-**Type: post, Action: replace-meta**
+#### Type: post, Action: replace-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -237,7 +237,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The value of the metadata.
 
-**Type: post, Action: delete-meta**
+#### Type: post, Action: delete-meta
 
 - ***required fields:*** type, action, site, title, name
 - ***all supported fields:*** type, action, site, title, name
@@ -248,7 +248,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the post.
 - ***name:*** The name of the custom field / metadata.
 
-**Type: post, Action: copy-meta**
+#### Type: post, Action: copy-meta
 
 - ***required fields:*** type, action, site, title, name, new-name
 - ***all supported fields:*** type, action, site, title, name, new-name
@@ -260,7 +260,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***new-name:*** The new name of the custom field.
 
-## Type: page
+### Type: page
 
 **Supported Actions:**
 
@@ -278,7 +278,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[delete-meta](#type-page-action-delete-meta):*** Deletes a custom field / metadata for the page.
 - ***[copy-meta](#type-page-action-copy-meta):*** Creates a copy of the custom field / metadata with a new name.  If the field does not exists, a copy will not be made.  If the new field already exists, it will be overwritten.
 
-**Type: page, Action: add**
+#### Type: page, Action: add
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, guid, parent, status, order, password, meta-{name}
@@ -298,7 +298,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***password:*** The password for page for a secured page.
 - ***meta-{name}:*** A custom field / meta data for the page.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-id".
 
-**Type: page, Action: update**
+#### Type: page, Action: update
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, parent, status, order, password, meta-{name}
@@ -317,7 +317,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***password:*** The password for page for a secured page.
 - ***meta-{name}:*** A custom field / meta data for the page.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-id".
 
-**Type: page, Action: replace**
+#### Type: page, Action: replace
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, guid, parent, status, order, password, meta-{name}
@@ -337,7 +337,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***password:*** The password for page for a secured page.
 - ***meta-{name}:*** A custom field / meta data for the page.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-id".
 
-**Type: page, Action: prepend**
+#### Type: page, Action: prepend
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content
@@ -348,7 +348,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the page.
 - ***content:*** Content to append to the page's content.
 
-**Type: page, Action: append**
+#### Type: page, Action: append
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content
@@ -359,7 +359,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the page.
 - ***content:*** Content to append to the page's content.
 
-**Type: page, Action: delete**
+#### Type: page, Action: delete
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title
@@ -369,7 +369,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 
-**Type: page, Action: rename**
+#### Type: page, Action: rename
 
 - ***required fields:*** type, action, site, title, new-title
 - ***all supported fields:*** type, action, site, title, new-title
@@ -380,7 +380,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the page.
 - ***new-title:*** The new title for the page.
 
-**Type: page, Action: grep**
+#### Type: page, Action: grep
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, title, subject, regex, replace-text
@@ -393,7 +393,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-**Type: page, Action: add-meta**
+#### Type: page, Action: add-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -405,7 +405,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The value of the metadata.
 
-**Type: page, Action: update-meta**
+#### Type: page, Action: update-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -417,7 +417,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The new value of the metadata.
 
-**Type: page, Action: replace-meta**
+#### Type: page, Action: replace-meta
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
@@ -429,7 +429,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***value:*** The value of the metadata.
 
-**Type: page, Action: delete-meta**
+#### Type: page, Action: delete-meta
 
 - ***required fields:*** type, action, site, title, name
 - ***all supported fields:*** type, action, site, title, name
@@ -440,7 +440,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***title:*** The title of the page.
 - ***name:*** The name of the custom field / metadata.
 
-**Type: page, Action: copy-meta**
+#### Type: page, Action: copy-meta
 
 - ***required fields:*** type, action, site, title, name, new-name
 - ***all supported fields:*** type, action, site, title, name, new-name
@@ -452,7 +452,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the custom field / metadata.
 - ***new-name:*** The new name of the custom field.
 
-## Type: link
+### Type: link
 
 **Supported Actions:**
 
@@ -463,7 +463,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[rename](#type-link-action-rename):*** Renames a link by changing it's name.
 - ***[grep](#type-link-action-grep):*** Search through a field in a page using a regular expression.  If the title of the page is not specified, then the grep will be performed on all pages in the site.
 
-**Type: link, Action: add**
+#### Type: link, Action: add
 
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
@@ -477,7 +477,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***target:*** The target for the link, such as "_blank".
 - ***categories:*** The category or categories for the link separated by a comma.
 
-**Type: link, Action: update**
+#### Type: link, Action: update
 
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
@@ -491,7 +491,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***target:*** The target for the link, such as "_blank" or "_top".
 - ***categories:*** The category or categories for the link separated by a comma.
 
-**Type: link, Action: replace**
+#### Type: link, Action: replace
 
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
@@ -505,7 +505,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***target:*** The target for the link, such as "_blank" or "_top".
 - ***categories:*** The category or categories for the link separated by a comma.
 
-**Type: link, Action: delete**
+#### Type: link, Action: delete
 
 - ***required fields:*** type, action, site, name
 - ***all supported fields:*** type, action, site, name
@@ -515,7 +515,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
 
-**Type: link, Action: rename**
+#### Type: link, Action: rename
 
 - ***required fields:*** type, action, site, name, new-name
 - ***all supported fields:*** type, action, site, name, new-name
@@ -526,7 +526,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the link.
 - ***new-name:*** The new name for the link.
 
-**Type: link, Action: grep**
+#### Type: link, Action: grep
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, name, subject, regex, replace-text
@@ -539,7 +539,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-## Type: taxonomy
+### Type: taxonomy
 
 **Supported Actions:**
 
@@ -547,7 +547,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[delete](#type-taxonomy-action-delete):*** Deletes taxonomy terms from a site.
 - ***[rename](#type-taxonomy-action-rename):*** Renames an existing taxonomy term to a new name.
 
-**Type: taxonomy, Action: add**
+#### Type: taxonomy, Action: add
 
 - ***required fields:*** type, action, site, name, terms
 - ***all supported fields:*** type, action, site, name, terms
@@ -558,7 +558,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the taxonomy.
 - ***terms:*** The name of the terms to add.
 
-**Type: taxonomy, Action: delete**
+#### Type: taxonomy, Action: delete
 
 - ***required fields:*** type, action, site, name, terms
 - ***all supported fields:*** type, action, site, name, terms
@@ -569,7 +569,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***name:*** The name of the taxonomy.
 - ***terms:*** The name of the terms to delete.
 
-**Type: taxonomy, Action: rename**
+#### Type: taxonomy, Action: rename
 
 - ***required fields:*** type, action, site, name, terms, new-terms
 - ***all supported fields:*** type, action, site, name, terms, new-terms
@@ -581,7 +581,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***terms:*** The name of terms that need to be renamed.
 - ***new-terms:*** The new names of the terms from the terms.  If multiple terms are specified in the terms field, then the same amount of terms should be specified in this field.
 
-## Type: site
+### Type: site
 
 **Supported Actions:**
 
@@ -591,7 +591,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[archive](#type-site-action-archive):*** Archives an existing site by marking as archived.
 - ***[grep](#type-site-action-grep):*** Search through a site using a regular expression.
 
-**Type: site, Action: add**
+#### Type: site, Action: add
 
 - ***required fields:*** type, action, site, title, user
 - ***all supported fields:*** type, action, site, title, description, domain, user, password, email, option-{name}
@@ -607,7 +607,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***email:*** The email of the admin user.  Only used if the user needs to be created.
 - ***option-{name}:*** An option for the site.  For example, to add an option for "connection-hub-version" as an option for a site: "option-connection-hub-version".
 
-**Type: site, Action: update**
+#### Type: site, Action: update
 
 - ***required fields:*** type, action, site, title, user
 - ***all supported fields:*** type, action, site, title, description, user, password, email, option-{name}
@@ -622,7 +622,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***email:*** The email of the admin user.  Only used if the user needs to be created.
 - ***option-{name}:*** An option for the site.  For example, to add an option for "connection-hub-version" as an option for a site: "option-connection-hub-version".
 
-**Type: site, Action: delete**
+#### Type: site, Action: delete
 
 - ***required fields:*** type, action, site
 - ***all supported fields:*** type, action, site
@@ -631,7 +631,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 
-**Type: site, Action: archive**
+#### Type: site, Action: archive
 
 - ***required fields:*** type, action, site
 - ***all supported fields:*** type, action, site
@@ -640,7 +640,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 
-**Type: site, Action: grep**
+#### Type: site, Action: grep
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, subject, regex, replace-text
@@ -652,7 +652,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***regex:*** The regular expression to used when searching for a match.
 - ***replace-text:*** The text to replace the matching text with.
 
-## Type: user
+### Type: user
 
 **Supported Actions:**
 
@@ -666,7 +666,7 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***[delete-meta](#type-user-action-delete-meta):*** Deletes a user meta field for a user.
 - ***[copy-meta](#type-user-action-copy-meta):*** Creates a copy of the user meta with a new name.  If the user meta field does not exists, a copy will not be made.  If the new field already exists, it will be overwritten.
 
-**Type: user, Action: add**
+#### Type: user, Action: add
 
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
@@ -682,7 +682,7 @@ If the site is specified the role is the user's role on the site, such as "admin
 If the site is not specified, then the role is user's role on the WordPress install.  For instance a user can be added a Super Admin by specifying "superadmin".
 - ***meta-{name}:*** A custom field / meta data for the user.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-url".
 
-**Type: user, Action: update**
+#### Type: user, Action: update
 
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
@@ -698,7 +698,7 @@ If the site is specified the role is the user's role on the site, such as "admin
 If the site is not specified, then the role is user's role on the WordPress install.  For instance a user can be added a Super Admin by specifying "superadmin".
 - ***meta-{name}:*** A custom field / meta data for the user.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-url".
 
-**Type: user, Action: replace**
+#### Type: user, Action: replace
 
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
@@ -714,7 +714,7 @@ If the site is specified the role is the user's role on the site, such as "admin
 If the site is not specified, then the role is user's role on the WordPress install.  For instance a user can be added a Super Admin by specifying "superadmin".
 - ***meta-{name}:*** A custom field / meta data for the user.  For example, to add a meta field for "profile-site-url" as a custom field for a page: "meta-profile-site-url".
 
-**Type: user, Action: delete**
+#### Type: user, Action: delete
 
 - ***required fields:*** type, action, site, user
 - ***all supported fields:*** type, action, site, user
@@ -724,7 +724,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***user:*** The username of the user.
 
-**Type: user, Action: add-meta**
+#### Type: user, Action: add-meta
 
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
@@ -735,7 +735,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the user meta data.
 - ***value:*** The value of the user meta data.
 
-**Type: user, Action: update-meta**
+#### Type: user, Action: update-meta
 
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
@@ -746,7 +746,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the user meta data.
 - ***value:*** The value of the user meta data.
 
-**Type: user, Action: replace-meta**
+#### Type: user, Action: replace-meta
 
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
@@ -757,7 +757,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the user meta data.
 - ***value:*** The value of the user meta data.
 
-**Type: user, Action: delete-meta**
+#### Type: user, Action: delete-meta
 
 - ***required fields:*** type, action, user, name
 - ***all supported fields:*** type, action, user, name
@@ -767,7 +767,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
 
-**Type: user, Action: copy-meta**
+#### Type: user, Action: copy-meta
 
 - ***required fields:*** type, action, user, name, new-name
 - ***all supported fields:*** type, action, user, name, new-name
@@ -778,7 +778,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the user meta data.
 - ***new-name:*** The new name of the user meta data.
 
-## Type: option
+### Type: option
 
 **Supported Actions:**
 
@@ -789,7 +789,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***[copy](#type-option-action-copy):*** Creates a copy of an existing site option with a new name.  If the option does not exists, a copy will not be made.  If the new name exists, it will be overwritten.
 - ***[grep](#type-option-action-grep):*** Search through value of a site option.  If a site option name is not specified, then all site option values will be searched.
 
-**Type: option, Action: add**
+#### Type: option, Action: add
 
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
@@ -800,7 +800,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the site option.
 - ***value:*** The value of the site option.
 
-**Type: option, Action: update**
+#### Type: option, Action: update
 
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
@@ -811,7 +811,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the site option.
 - ***value:*** The value of the site option.
 
-**Type: option, Action: replace**
+#### Type: option, Action: replace
 
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
@@ -822,7 +822,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the site option.
 - ***value:*** The value of the site option.
 
-**Type: option, Action: delete**
+#### Type: option, Action: delete
 
 - ***required fields:*** type, action, site, name
 - ***all supported fields:*** type, action, site, name
@@ -832,7 +832,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
 
-**Type: option, Action: copy**
+#### Type: option, Action: copy
 
 - ***required fields:*** type, action, site, name, new-name
 - ***all supported fields:*** type, action, site, name, new-name
@@ -843,7 +843,7 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***name:*** The name of the site option.
 - ***new-name:*** The new name of the site option.
 
-**Type: option, Action: grep**
+#### Type: option, Action: grep
 
 - ***required fields:*** type, action, site, regex, replace-text
 - ***all supported fields:*** type, action, site, name, regex, replace-text

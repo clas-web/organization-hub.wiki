@@ -39,7 +39,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, guid, status, password, categories, tags, taxonomy-{name}, meta-{name}
------- 
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:***  The excerpt of the post.
@@ -60,6 +62,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, status, password, categories, tags, taxonomy-{name}, meta-{name}
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:*** The excerpt of the post.
@@ -79,6 +84,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content, post-type, date, author, slug, guid, status, password, categories, tags, taxonomy-{name}, meta-{name}
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:*** The excerpt of the post.
@@ -99,6 +107,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:*** Content to prepend to the post's excerpt.
@@ -108,6 +119,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, excerpt, content
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***excerpt:*** Content to prepend to the post's excerpt.
@@ -117,6 +131,9 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title
+
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 
@@ -124,6 +141,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, new-title
 - ***all supported fields:*** type, action, site, title, new-title
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
@@ -133,6 +152,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, title, post-type, subject, regex, replace-text
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.  If the title of the post is not specified, then all posts on the site will be searched for a match to the regex.
@@ -146,6 +167,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***categories:*** The category/categories to add to the post's existing categories.  If the category does not exist, then the category will be created.  If the category should be created in a hierarchy, then the format should be "parent > child".  If the parent or any ancestors of a category have not been created, then they will be created.  Multiple categories should be separated by a comma with categories containing commas enclosed in quotes (").
@@ -156,6 +179,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
@@ -168,6 +193,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, categories, tags, taxonomy-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***categories:*** The category/categories to remove from the post.  Multiple categories should be separated by a comma with categories containing commas enclosed in quotes (").
@@ -179,6 +206,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***name:*** The name of the custom field / metadata.
@@ -188,6 +217,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
@@ -199,6 +230,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***name:*** The name of the custom field / metadata.
@@ -209,6 +242,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name
 - ***all supported fields:*** type, action, site, title, name
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
 - ***name:*** The name of the custom field / metadata.
@@ -217,6 +252,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, name, new-name
 - ***all supported fields:*** type, action, site, title, name, new-name
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the post.
@@ -246,6 +283,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, guid, parent, status, order, password, meta-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***content:*** The content of the page.
@@ -264,6 +303,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, parent, status, order, password, meta-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***content:*** The content of the page.
@@ -280,6 +321,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content, date, author, slug, guid, parent, status, order, password, meta-{name}
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
@@ -299,6 +342,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***content:*** Content to append to the page's content.
@@ -307,6 +352,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title, content
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
@@ -317,6 +364,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title
 - ***all supported fields:*** type, action, site, title
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 
@@ -324,6 +373,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, new-title
 - ***all supported fields:*** type, action, site, title, new-title
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
@@ -333,6 +384,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, title, subject, regex, replace-text
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.  If the title of the page is not specified, then all pages on the site will be searched for a match to the regex.
@@ -345,6 +398,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***name:*** The name of the custom field / metadata.
@@ -354,6 +409,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
@@ -365,6 +422,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name, value
 - ***all supported fields:*** type, action, site, title, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***name:*** The name of the custom field / metadata.
@@ -375,6 +434,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, name
 - ***all supported fields:*** type, action, site, title, name
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
 - ***name:*** The name of the custom field / metadata.
@@ -383,6 +444,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, title, name, new-name
 - ***all supported fields:*** type, action, site, title, name, new-name
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the page.
@@ -405,6 +468,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
 - ***url:*** The url for the link.
@@ -416,6 +481,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
@@ -429,6 +496,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, name, url
 - ***all supported fields:*** type, action, site, name, url, description, target, categories
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
 - ***url:*** The url for the link.
@@ -441,6 +510,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, name
 - ***all supported fields:*** type, action, site, name
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
 
@@ -448,6 +519,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, name, new-name
 - ***all supported fields:*** type, action, site, name, new-name
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.
@@ -457,6 +530,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, name, subject, regex, replace-text
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the link.  If not specified, then all links on the site are searched.
@@ -477,6 +552,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, name, terms
 - ***all supported fields:*** type, action, site, name, terms
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the taxonomy.
 - ***terms:*** The name of the terms to add.
@@ -486,6 +563,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, name, terms
 - ***all supported fields:*** type, action, site, name, terms
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the taxonomy.
 - ***terms:*** The name of the terms to delete.
@@ -494,6 +573,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 
 - ***required fields:*** type, action, site, name, terms, new-terms
 - ***all supported fields:*** type, action, site, name, terms, new-terms
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the taxonomy.
@@ -515,6 +596,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, user
 - ***all supported fields:*** type, action, site, title, description, domain, user, password, email, option-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the site.
 - ***description:*** The description of the site.
@@ -529,6 +612,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site, title, user
 - ***all supported fields:*** type, action, site, title, description, user, password, email, option-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***title:*** The title of the site.
 - ***description:*** The description of the site.
@@ -542,6 +627,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site
 - ***all supported fields:*** type, action, site
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 
 **type: site, action: archive**
@@ -549,12 +636,16 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, site
 - ***all supported fields:*** type, action, site
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 
 **type: site, action: grep**
 
 - ***required fields:*** type, action, site, subject, regex, replace-text
 - ***all supported fields:*** type, action, site, subject, regex, replace-text
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***subject:*** The subject to search for a match for the regex.  Supported options are: title, description
@@ -580,6 +671,8 @@ Batch Upload allows for the addition, modification, or removal of vast amounts o
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***user:*** The username of the user.
 - ***password:*** The password for the user.
@@ -593,6 +686,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***user:*** The username of the user.
@@ -608,6 +703,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, user
 - ***all supported fields:*** type, action, site, user, password, email, role, meta-{name}
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***user:*** The username of the user.
 - ***password:*** The password for the user.
@@ -622,6 +719,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, site, user
 - ***all supported fields:*** type, action, site, user
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***user:*** The username of the user.
 
@@ -629,6 +728,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
+
+*Field Descriptions*
 
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
@@ -639,6 +740,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
 
+*Field Descriptions*
+
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
 - ***value:*** The value of the user meta data.
@@ -647,6 +750,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, user, name, value
 - ***all supported fields:*** type, action, user, name, value
+
+*Field Descriptions*
 
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
@@ -657,6 +762,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, user, name
 - ***all supported fields:*** type, action, user, name
 
+*Field Descriptions*
+
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
 
@@ -664,6 +771,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, user, name, new-name
 - ***all supported fields:*** type, action, user, name, new-name
+
+*Field Descriptions*
 
 - ***user:*** The username of the user.
 - ***name:*** The name of the user meta data.
@@ -685,6 +794,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
 - ***value:*** The value of the site option.
@@ -693,6 +804,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
@@ -703,6 +816,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, site, name, value
 - ***all supported fields:*** type, action, site, name, value
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
 - ***value:*** The value of the site option.
@@ -712,6 +827,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 - ***required fields:*** type, action, site, name
 - ***all supported fields:*** type, action, site, name
 
+*Field Descriptions*
+
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
 
@@ -719,6 +836,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, site, name, new-name
 - ***all supported fields:*** type, action, site, name, new-name
+
+*Field Descriptions*
 
 - ***site:*** The site's name / slug (NOT required for site level Batch Upload).
 - ***name:*** The name of the site option.
@@ -728,6 +847,8 @@ If the site is not specified, then the role is user's role on the WordPress inst
 
 - ***required fields:*** type, action, site, regex, replace-text
 - ***all supported fields:*** type, action, site, name, regex, replace-text
+
+*Field Descriptions*
 
 - ***site:*** The site's name or slug.
 - ***name:*** The name of the site option.  If the name is not specified, then all option values are searched.
